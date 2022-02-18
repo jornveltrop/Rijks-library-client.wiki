@@ -8,7 +8,7 @@ Hier lees je de documentatie van mijn app voor het vak WAFS in de minor WEB van 
 
 Vragen? Of een goed idee? Stuur gerust een mail naar: jorn1veltrop@gmail.com of maak een [issue](https://github.com/jornveltrop/Rijks-library/issues) aan. 
 
-## [WEEK 1](https://github.com/jornveltrop/blok-tech/wiki/Week-1)
+### [Bekijk week 1](https://github.com/jornveltrop/blok-tech/wiki/Week-1)
 
 ---
 
