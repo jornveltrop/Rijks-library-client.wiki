@@ -1,5 +1,7 @@
 ## Navigatie
 
+## [Home](https://github.com/jornveltrop/Rijks-library/wiki)
+
 ### [Week 1](https://github.com/jornveltrop/Rijks-library/wiki/Week-1)
 
 ### [Week 2](https://github.com/jornveltrop/Rijks-library/wiki/Week-2)
