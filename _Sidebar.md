@@ -15,7 +15,7 @@
 
 -   [Progressive Enhancement](https://github.com/jornveltrop/blok-tech/wiki/Progressive_Enhancement)
 
-```
+```{toggle}
 ## Week 1
 
 -   [API Test](https://github.com/jornveltrop/blok-tech/wiki/Concept)
