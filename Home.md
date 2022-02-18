@@ -1,4 +1,4 @@
-# <img src="images/wiki-header.png" width="100%" alt="banner">
+# <img src="images/banner.jpg" width="100%" alt="banner">
 
 👋
 
