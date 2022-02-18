@@ -13,6 +13,7 @@ Vragen? Of een goed idee? Stuur gerust een mail naar: jorn1veltrop@gmail.com of 
 ---
 
 **Auteur:** Jorn Veltrop <br>
+**Vak:** WAFS <br>
 **Datum:** 18 - 2 - 2022 <br>
 **Minor:** CMDA Web Design & Development <br>
 **Schooljaar:** 3
