@@ -54,9 +54,9 @@ Deze week heb ik ook gekeken naar JS modules. Ik heb als eerste stap de Function
 <img src="images/week3/week-3-funcite-geenSplits.png" width="70%" alt="Functies niet opgesplitst">
 
 ### After:
-<img src="images/week3/week-3-funcite-splits1.png" width="49%" alt="Functies splitsen 1">
+<img src="images/week3/week-3-funcite-splits1.png" width="50%" alt="Functies splitsen 1">
 
-<img src="images/week3/week-3-funcite-splits2.png" width="50%" alt="Functies splitsen 2">
+<img src="images/week3/week-3-funcite-splits2.png" width="51%" alt="Functies splitsen 2">
 
 
 
