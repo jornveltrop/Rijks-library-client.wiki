@@ -1,18 +1,34 @@
-# Week 1
+# Week 2
 
-## De opdracht
+## Schets omzetten
 
-Voor de eindopdracht voor het vak WAFS moesten we kiezen aan welke User story we zouden gaan werken. 
+Na week 1 heb ik mijn schetsen omgezet in een eerste opzet voor de eind versie met HTML, CSS en JavaScript:
 
-Ik koos voor de case van het Rijksmuseum:
+<img src="images/week2/week2-eersteOpzet.png" width="100%" alt="Eerste opzet applicatie">
 
-*As an art lover, I want to be able to search and view art from the Rijksmuseum at home, so that I can still enjoy art during a lockdown [Rijksmuseum - RijksData API](https://github.com/cmda-minor-web/web-app-from-scratch-2122/blob/main/course/rijksmuseum.md)*
+De applicatie laat standaard een aantal werken zien als je de site opent. Dit heet "Uitgelicht". Vervolgens kun je rechts onder zoeken. De ingevulde waarde in het zoekveld wordt mee gegeven in de URL van de API. 
 
-## API
-Voor de opdracht gaan we werken met API's. Ik had daar nog nooit mee gewerkt. Wel heb ik al eerder JSON data opgehaald van af een database. 
+<img src="images/week2/week2-code1.png" width="90%" alt="Code zoekveld en API">
 
-Ik begon eerst met testen hoe de API precies in elkaar zat, wat er wel en niet kon. Daarvoor had ik een snelle Web app in elkaar gezet.
+De data die vervolgens terug komt wordt met een "ForEach" statement in de HTML geplaatst.
 
-<img/
+<img src="images/week2/week2-code2.png" width="70%" alt="Code data ">
+
+
+### Logo
+Voor de applicatie heb ik een logootje gemaakt:
+
+<img src="images/week2/week2-logo.png" width="200px" alt="Logo Rijksmuseum applicatie">
+
+De applicatie heet **Rijks Library**. Hierin kunnen bezoekers zoeken naar kunstwerken.
+
+### Font
+Ook heb ik voor het ontwerp het lettertype van het Rijksmuseum gebruikt.
+
+<img src="images/week2/week2-font.png" width="200px" alt="Font Rijksmuseum">
+
+## [Ga verder naar week 3 >](https://github.com/jornveltrop/Rijks-library/wiki/Week-3)
+
+
 
  

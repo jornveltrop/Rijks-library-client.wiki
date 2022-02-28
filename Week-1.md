@@ -20,9 +20,18 @@ In deze versie heb ik de eerste data opgehaald. Dit lukte best snel. Daarom ben 
 
 Daarna ben ik de eerste styling gaan toepassen en de titel van het kunstwerk gaan toevoegen. Ook de kunst objecten responsive maken heb ik in de eerste week al even gedaan.
 
-Aan het einde van week 1 wilde ik de eerste feedback aan de gebruiker ook al even testen. Daarvoor heb ik een "Gezocht naar: ..." Titel bovenaan de pagina toegevoegd.
+Aan het einde van week 1 wilde ik de eerste feedback aan de gebruiker ook al even testen. Daarvoor heb ik een, "Gezocht naar: ...", titel bovenaan de pagina toegevoegd.
+
+## Schetsen applicatie
+Na het succesvol uitproberen van de API ben ik gaan schetsen voor mijn eind versie:
+
+<img src="images/week1/schets1.png" width="45%" alt="Schets 1 applicatie">
+
+<img src="images/week1/schets2.png" width="45%" alt="Schets 2 applicatie">
+
+<img src="images/week1/schets3.png" width="45%" alt="Schets 3 applicatie">
 
 
 
-### [Ga verder naar week 2](
+## [Ga verder naar week 2 >](https://github.com/jornveltrop/Rijks-library/wiki/Week-2)
  
